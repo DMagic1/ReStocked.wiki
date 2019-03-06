@@ -17,7 +17,7 @@
 -----------------
 ### Deprecated Parts
 - [ ] **FL-T100_v1** ![][shield:outscope]
-- [ ] **Probodobodyne QBE** ![][shield:outscope]
+- [ ] **Probodobodyne QBE_v1** ![][shield:outscope]
 
 
 [shield:model]: https://img.shields.io/badge/Model-red.svg
